@@ -1,5 +1,5 @@
 
-/* Auvytrona identity overrides — original portfolio content/layout retained */
+/* Auvytrona identity overrides */
 
 .brand .brand-name {
   color: #f4f7ff;
@@ -94,6 +94,12 @@
   }
 }
 
+@media(max-width:480px) {
+  .social-links {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Responsive refinements */
 
 *, *::before, *::after {
@@ -169,35 +175,15 @@ img, svg, video, iframe {
   max-width: 100%;
 }
 
-/* Navigation brand and logo */
+/* Navbar logo */
 
 .nav .brand {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: .65rem;
+  gap: 0.65rem;
   min-width: 0;
   text-decoration: none;
-}
-
-.nav .brand-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: .12rem;
-  min-width: 0;
-  line-height: 1.15;
-}
-
-.nav .brand .brand-name {
-  display: block;
-  font-size: 1.12rem;
-  line-height: 1.2;
-}
-
-.nav .brand .brand-caption {
-  display: block;
-  font-size: .58rem;
 }
 
 .navbar-logo {
@@ -213,6 +199,28 @@ img, svg, video, iframe {
   opacity: 1 !important;
   position: relative;
   z-index: 999;
+}
+
+.nav .brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.12rem;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.nav .brand .brand-name {
+  display: block;
+  font-size: 1.12rem;
+  line-height: 1.2;
+}
+
+.nav .brand .brand-caption {
+  display: block;
+  font-size: 0.58rem;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 /* Tablet */
@@ -307,15 +315,15 @@ img, svg, video, iframe {
   }
 
   .about-grid, .contact-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
 
   .skills-grid, .projects-grid, .services-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
 
   .social-links {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
 }
 
@@ -336,10 +344,6 @@ img, svg, video, iframe {
     min-width: 38px !important;
     min-height: 38px !important;
     flex-basis: 38px !important;
-  }
-
-  .nav .brand {
-    gap: .45rem;
   }
 
   .brand .brand-name {
@@ -447,12 +451,6 @@ img, svg, video, iframe {
 }
 
 /* Small mobile screens */
-
-@media (max-width: 480px) {
-  .social-links {
-    grid-template-columns: 1fr;
-  }
-}
 
 @media (max-width: 360px) {
   .container {
